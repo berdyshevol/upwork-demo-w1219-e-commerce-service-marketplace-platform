@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sparklepro",
+    "name": "SparklePro Home Services",
+    "tagline_en": "Insured crews, same-day photo report",
+    "tagline_ar": "فرق مؤمَّنة وتقرير مصور في نفس اليوم",
+    "rating": 4.9,
+    "reviewCount": 412,
+    "jobsCompleted": 1280,
+    "rateMultiplier": 1.18,
+    "zoneIds": ["downtown", "marina", "jumeirah", "business-bay"],
+    "unavailableSlots": ["d3-morning", "d0-morning", "d6-evening"]
+  },
+  {
+    "id": "homecare",
+    "name": "HomeCare Collective",
+    "tagline_en": "Co-op of vetted independent technicians",
+    "tagline_ar": "تعاونية من فنيين مستقلين موثوقين",
+    "rating": 4.6,
+    "reviewCount": 208,
+    "jobsCompleted": 640,
+    "rateMultiplier": 1,
+    "zoneIds": ["downtown", "business-bay", "al-barsha"],
+    "unavailableSlots": ["d1-evening", "d4-afternoon", "d0-morning"]
+  },
+  {
+    "id": "gulfserve",
+    "name": "GulfServe",
+    "tagline_en": "Budget crews, 90-day workmanship warranty",
+    "tagline_ar": "فرق اقتصادية مع ضمان عمل ٩٠ يومًا",
+    "rating": 4.4,
+    "reviewCount": 96,
+    "jobsCompleted": 310,
+    "rateMultiplier": 0.92,
+    "zoneIds": ["downtown", "marina", "al-barsha"],
+    "unavailableSlots": ["d2-morning", "d5-afternoon"]
+  },
+  {
+    "id": "swiftfix",
+    "name": "SwiftFix Crew",
+    "tagline_en": "Two-hour arrival window, live technician ETA",
+    "tagline_ar": "نافذة وصول ساعتان مع تتبع الفني",
+    "rating": 4.7,
+    "reviewCount": 331,
+    "jobsCompleted": 905,
+    "rateMultiplier": 1.08,
+    "zoneIds": ["downtown", "jumeirah"],
+    "unavailableSlots": ["d5-evening", "d0-afternoon"]
+  },
+  {
+    "id": "oasis",
+    "name": "Oasis Facilities",
+    "tagline_en": "Villa and waterfront specialists",
+    "tagline_ar": "متخصصون في الفلل والواجهات البحرية",
+    "rating": 4.2,
+    "reviewCount": 54,
+    "jobsCompleted": 180,
+    "rateMultiplier": 0.85,
+    "zoneIds": ["marina", "al-barsha", "palm-jumeirah"],
+    "unavailableSlots": ["d2-evening", "d0-morning", "d4-morning"]
+  },
+  {
+    "id": "emirates-homepro",
+    "name": "Emirates HomePro",
+    "tagline_en": "Premium tier, supervisor on every job",
+    "tagline_ar": "الفئة المميزة مع مشرف في كل مهمة",
+    "rating": 4.8,
+    "reviewCount": 620,
+    "jobsCompleted": 2100,
+    "rateMultiplier": 1.3,
+    "zoneIds": ["jumeirah", "business-bay"],
+    "unavailableSlots": ["d1-morning", "d3-afternoon"]
+  }
+]

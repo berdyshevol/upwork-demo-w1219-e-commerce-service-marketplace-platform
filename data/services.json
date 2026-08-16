@@ -1,0 +1,206 @@
+[
+  {
+    "id": "svc-deep-cleaning",
+    "slug": "deep-cleaning",
+    "name_en": "Deep Cleaning",
+    "name_ar": "تنظيف عميق",
+    "description_en": "Room-by-room deep clean with degreasing, descaling and interior window work.",
+    "description_ar": "تنظيف عميق غرفة بغرفة يشمل إزالة الدهون والترسبات وتنظيف النوافذ من الداخل.",
+    "icon": "🧽",
+    "basePrice": 220,
+    "questions": [
+      {
+        "id": "property-type",
+        "order": 1,
+        "type": "select",
+        "required": true,
+        "label_en": "What are we cleaning?",
+        "label_ar": "ما الذي سننظفه؟",
+        "options": [
+          { "value": "studio", "label_en": "Studio", "label_ar": "استوديو", "priceMultiplier": 0.85 },
+          { "value": "apartment", "label_en": "Apartment", "label_ar": "شقة", "priceMultiplier": 1 },
+          { "value": "villa", "label_en": "Villa", "label_ar": "فيلا", "priceMultiplier": 1.35 }
+        ]
+      },
+      {
+        "id": "bedrooms",
+        "order": 2,
+        "type": "stepper",
+        "required": true,
+        "label_en": "Bedrooms",
+        "label_ar": "غرف النوم",
+        "min": 1,
+        "max": 6,
+        "default": 2,
+        "includedUnits": 1,
+        "unitDelta": 45,
+        "unitLabel_en": "bedroom",
+        "unitLabel_ar": "غرفة نوم"
+      },
+      {
+        "id": "oven",
+        "order": 3,
+        "type": "toggle",
+        "required": false,
+        "label_en": "Add oven deep-clean",
+        "label_ar": "إضافة تنظيف عميق للفرن",
+        "hint_en": "Racks, door glass and cavity, degreased by hand.",
+        "hint_ar": "الرفوف وزجاج الباب والتجويف، تُنظف يدويًا من الدهون.",
+        "priceDelta": 60
+      }
+    ]
+  },
+  {
+    "id": "svc-ac-servicing",
+    "slug": "ac-servicing",
+    "name_en": "AC Servicing",
+    "name_ar": "صيانة التكييف",
+    "description_en": "Coil clean, filter replacement and drain flush before the summer load hits.",
+    "description_ar": "تنظيف الملفات واستبدال الفلاتر وتنظيف التصريف قبل حِمل الصيف.",
+    "icon": "❄️",
+    "basePrice": 150,
+    "questions": [
+      {
+        "id": "unit-type",
+        "order": 1,
+        "type": "select",
+        "required": true,
+        "label_en": "Which system do you have?",
+        "label_ar": "ما نوع النظام لديك؟",
+        "options": [
+          { "value": "window", "label_en": "Window unit", "label_ar": "وحدة شباك", "priceMultiplier": 0.9 },
+          { "value": "split", "label_en": "Split unit", "label_ar": "وحدة سبليت", "priceMultiplier": 1 },
+          { "value": "ducted", "label_en": "Ducted / central", "label_ar": "مركزي / مجاري هواء", "priceMultiplier": 1.5 }
+        ]
+      },
+      {
+        "id": "units",
+        "order": 2,
+        "type": "stepper",
+        "required": true,
+        "label_en": "How many units?",
+        "label_ar": "كم عدد الوحدات؟",
+        "min": 1,
+        "max": 10,
+        "default": 2,
+        "includedUnits": 1,
+        "unitDelta": 80,
+        "unitLabel_en": "extra unit",
+        "unitLabel_ar": "وحدة إضافية"
+      },
+      {
+        "id": "gas-refill",
+        "order": 3,
+        "type": "toggle",
+        "required": false,
+        "label_en": "Include refrigerant top-up",
+        "label_ar": "تعبئة غاز التبريد",
+        "hint_en": "R-410A top-up with a pressure check on each circuit.",
+        "hint_ar": "تعبئة R-410A مع فحص الضغط لكل دائرة.",
+        "priceDelta": 120
+      }
+    ]
+  },
+  {
+    "id": "svc-plumbing",
+    "slug": "plumbing",
+    "name_en": "Plumbing",
+    "name_ar": "سباكة",
+    "description_en": "Licensed plumber call-out for leaks, blockages and water heater faults.",
+    "description_ar": "زيارة سباك مرخص لمعالجة التسريبات والانسدادات وأعطال السخان.",
+    "icon": "🔧",
+    "basePrice": 120,
+    "questions": [
+      {
+        "id": "issue",
+        "order": 1,
+        "type": "select",
+        "required": true,
+        "label_en": "What needs fixing?",
+        "label_ar": "ما الذي يحتاج إصلاحًا؟",
+        "options": [
+          { "value": "tap", "label_en": "Leaking tap or mixer", "label_ar": "صنبور أو خلاط يسرّب", "priceDelta": 0 },
+          { "value": "drain", "label_en": "Blocked drain", "label_ar": "تصريف مسدود", "priceDelta": 70 },
+          { "value": "heater", "label_en": "Water heater fault", "label_ar": "عطل في سخان المياه", "priceDelta": 140 }
+        ]
+      },
+      {
+        "id": "fixtures",
+        "order": 2,
+        "type": "stepper",
+        "required": true,
+        "label_en": "Fixtures affected",
+        "label_ar": "عدد التجهيزات المتأثرة",
+        "min": 1,
+        "max": 8,
+        "default": 1,
+        "includedUnits": 1,
+        "unitDelta": 35,
+        "unitLabel_en": "extra fixture",
+        "unitLabel_ar": "تجهيزة إضافية"
+      },
+      {
+        "id": "urgent",
+        "order": 3,
+        "type": "toggle",
+        "required": false,
+        "label_en": "Same-day emergency call-out",
+        "label_ar": "زيارة طارئة في نفس اليوم",
+        "hint_en": "Plumber diverted from the queue, on site within four hours.",
+        "hint_ar": "يتم تحويل السباك من الطابور والوصول خلال أربع ساعات.",
+        "priceDelta": 90
+      }
+    ]
+  },
+  {
+    "id": "svc-handyman",
+    "slug": "handyman",
+    "name_en": "Handyman",
+    "name_ar": "فني صيانة عامة",
+    "description_en": "Hourly handyman for assembly, mounting, patching and the jobs on the list.",
+    "description_ar": "فني بالساعة للتركيب والتعليق والترميم وبقية المهام في قائمتك.",
+    "icon": "🛠️",
+    "basePrice": 100,
+    "questions": [
+      {
+        "id": "job-type",
+        "order": 1,
+        "type": "select",
+        "required": true,
+        "label_en": "What is the job?",
+        "label_ar": "ما هي المهمة؟",
+        "options": [
+          { "value": "assembly", "label_en": "Furniture assembly", "label_ar": "تركيب أثاث", "priceDelta": 0 },
+          { "value": "mounting", "label_en": "Wall mounting & shelves", "label_ar": "تعليق على الجدران ورفوف", "priceDelta": 40 },
+          { "value": "painting", "label_en": "Painting touch-ups", "label_ar": "لمسات دهان", "priceDelta": 85 }
+        ]
+      },
+      {
+        "id": "hours",
+        "order": 2,
+        "type": "stepper",
+        "required": true,
+        "label_en": "Hours booked",
+        "label_ar": "عدد الساعات المحجوزة",
+        "min": 1,
+        "max": 8,
+        "default": 2,
+        "includedUnits": 1,
+        "unitDelta": 55,
+        "unitLabel_en": "extra hour",
+        "unitLabel_ar": "ساعة إضافية"
+      },
+      {
+        "id": "materials",
+        "order": 3,
+        "type": "toggle",
+        "required": false,
+        "label_en": "Provider brings materials",
+        "label_ar": "المزود يحضر المواد",
+        "hint_en": "Fixings, anchors and filler included, billed at cost.",
+        "hint_ar": "المثبتات والبراغي ومعجون الترميم مشمولة بسعر التكلفة.",
+        "priceDelta": 65
+      }
+    ]
+  }
+]

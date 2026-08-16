@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-brand-50: #eef7f4;
+  --color-brand-100: #d3ebe4;
+  --color-brand-500: #0f8a6a;
+  --color-brand-600: #0c7359;
+  --color-brand-700: #0a5c48;
+  --color-ink-900: #0d1b2a;
+  --color-ink-700: #35495e;
+  --color-ink-500: #5c6f83;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  background: #f6f8f9;
+  color: var(--color-ink-900);
+  font-family:
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    'Noto Sans Arabic',
+    'Helvetica Neue',
+    Arial,
+    sans-serif;
+}
+
+/* Arabic reads better with a touch more line height. */
+html[lang='ar'] body {
+  line-height: 1.8;
+}
+
+/*
+ * Directional glyphs (arrows, chevrons) must mirror when the document flips.
+ * Spacing mirrors on its own because every rule uses logical properties
+ * (ms-/me-/ps-/pe-/text-start), so there is nothing to flip there.
+ */
+.flip-rtl {
+  display: inline-block;
+}
+
+[dir='rtl'] .flip-rtl {
+  transform: scaleX(-1);
+}
+
+@utility card {
+  background: white;
+  border-radius: 1rem;
+  border: 1px solid #e3e8ec;
+  box-shadow: 0 1px 2px rgb(13 27 42 / 0.04);
+}

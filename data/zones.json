@@ -1,0 +1,8 @@
+[
+  { "id": "al-barsha", "name_en": "Al Barsha", "name_ar": "البرشاء", "surcharge": 0 },
+  { "id": "business-bay", "name_en": "Business Bay", "name_ar": "الخليج التجاري", "surcharge": 15 },
+  { "id": "marina", "name_en": "Marina", "name_ar": "المارينا", "surcharge": 20 },
+  { "id": "downtown", "name_en": "Downtown", "name_ar": "وسط المدينة", "surcharge": 25 },
+  { "id": "jumeirah", "name_en": "Jumeirah", "name_ar": "جميرا", "surcharge": 35 },
+  { "id": "palm-jumeirah", "name_en": "Palm Jumeirah", "name_ar": "نخلة جميرا", "surcharge": 45 }
+]

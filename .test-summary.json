@@ -1,0 +1,11 @@
+{
+  "total": 19,
+  "passing": 19,
+  "spec_files": [
+    "tests/catalogue-questions.spec.ts",
+    "tests/quotes.spec.ts",
+    "tests/booking.spec.ts",
+    "tests/i18n-rtl.spec.ts",
+    "tests/byok.spec.ts"
+  ]
+}
